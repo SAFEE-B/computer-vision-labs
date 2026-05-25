@@ -1,0 +1,36 @@
+# Datasets and large archives
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# Dataset directories
+data/
+datasets/
+archive/
+Training Data/
+VOC2012*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
